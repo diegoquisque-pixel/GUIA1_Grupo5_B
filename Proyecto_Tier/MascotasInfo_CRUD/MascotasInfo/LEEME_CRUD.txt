@@ -1,0 +1,36 @@
+PROYECTO MASCOTASINFO - CRUD FUNCIONAL
+
+Cambios realizados:
+1. Se corrigió la conexión a MySQL.
+2. Se agregó el conector mysql-connector-j-8.0.33.jar dentro de la carpeta lib.
+3. Se arregló la ruta de librerías del proyecto NetBeans para que no use rutas de otra computadora.
+4. Se agregó la tabla MASCOTAS_INFO para manejar el CRUD de información, alimentación y consejos.
+5. Se corrigieron los botones:
+   - AGREGAR: guarda nombre, información, alimentación y consejos.
+   - BUSCAR: busca por ID o nombre y muestra la información en la pantalla principal.
+   - MODIFICAR: busca por ID o nombre y permite actualizar la información.
+   - ELIMINAR: elimina por ID o nombre.
+6. Las ventanas secundarias ahora se cierran sin cerrar todo el programa.
+
+Base de datos:
+- El proyecto usa la base: tierliebe_db
+- La tabla nueva es: MASCOTAS_INFO
+- También se incluye el archivo crud_mascotas_info.sql para crear la tabla manualmente.
+
+Conexión:
+- Archivo: src/Conexion.java
+- Usuario: root
+- Contraseña actual: admin
+
+Si tu MySQL usa otra contraseña, cambia esta línea:
+private static final String PASSWORD = "admin";
+
+Por ejemplo:
+private static final String PASSWORD = "12345";
+
+Cómo usar:
+1. Descomprime el ZIP.
+2. En NetBeans, abre la carpeta MascotasInfo.
+3. Revisa que en Libraries aparezca mysql-connector-j-8.0.33.jar.
+4. Ejecuta el proyecto.
+5. Si no guarda, revisa usuario/contraseña de MySQL en Conexion.java.
